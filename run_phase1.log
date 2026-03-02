@@ -1,0 +1,28 @@
+
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+  PHASE 1: Data Pipeline Setup
+  Started at: 2026-03-02 23:27:27
+🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 🚀 
+
+=======================================================
+  STEP 1: Creating Database & Tables
+=======================================================
+✅ Database created successfully at: /workspaces/AI/data/nifty_trading.db
+   Tables: options_chain, nifty_ohlcv, market_signals, iv_history, trades_log
+
+=======================================================
+  STEP 2: Fetching Historical Nifty 50 Price Data
+=======================================================
+This fetches 2 years of daily, 1-hour, and 15-min candles.
+This may take 1-2 minutes...
+
+=======================================================
+  Nifty 50 Historical Data Fetcher
+=======================================================
+
+📥 Fetching Nifty 50 Daily (2 years)...
+   Rows fetched: 493
+   Date range:   2024-03-04 → 2026-03-02
+❌ Historical data fetch failed: type NoneType doesn't define __round__ method
+   Make sure you have internet access and yfinance is installed.
+   Try: pip install yfinance
